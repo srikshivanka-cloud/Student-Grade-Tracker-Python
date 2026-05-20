@@ -1,0 +1,6 @@
+Student Grade Report
+
+Ali: Total=255, Subjects=3, Avg=85.00, GPA=3.7, Category=Very Good
+Sara: Total=275, Subjects=3, Avg=91.67, GPA=4.0, Category=Excellent
+John: Total=217, Subjects=3, Avg=72.33, GPA=3.0, Category=Good
+Emma: Total=195, Subjects=3, Avg=65.00, GPA=2.0, Category=Average
